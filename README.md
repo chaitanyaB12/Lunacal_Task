@@ -1,5 +1,4 @@
-Responsive Salesforce Profile & Gallery Assignment
-A responsive React UI assignment replicating the provided Salesforce sales rep Figma profile and gallery component, per internship instructions.
+# A responsive React UI assignment.
 
 Features
 Responsive layout: adapts for laptop/desktop screens (≥768px width)
@@ -38,7 +37,8 @@ src/
 ```
 
 
-Getting Started
+## Getting Started
+
 1. Clone the repository
 
 git clone <your-repo-link>
@@ -57,7 +57,7 @@ npm run dev
 4. View the app
 Open http://localhost:3000 in your browser.
 
-``Assignment Instructions :
+## Assignment Instructions :
 
 1. Duplicate the provided Figma for local use
 
