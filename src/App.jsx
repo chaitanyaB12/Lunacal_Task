@@ -7,8 +7,7 @@ const App = () => {
   const [activeTab, setActiveTab] = useState('About Me');
 
   return (
-    // Outer container: Dark background, uses flex to push content to the far right
-    // 'justify-end' pushes all content to the right edge.
+  
     <div className="min-h-screen bg-neutral-800 flex justify-end p-4 md:p-10 lg:p-13">
       
       <div className='w-full max-w-7xl mx-auto'>
@@ -25,11 +24,8 @@ const App = () => {
              
             </div>
             </div>
-            {/* This space is intentionally EMPTY to fulfill assignment requirement #4 */}
           </div>
           
-      {/* Widgets Container: Defines the maximum width and stacks the two widgets */}
-      {/* This container will be pushed to the right edge by the parent's justify-end class. */}
       <div className="w-full max-w-xl lg:max-w-2xl space-y-4"> 
         
         {/* 1. Top Widget: Tabs and Content */}
